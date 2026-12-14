@@ -15,7 +15,8 @@ How to use each one: **[boing.land](https://boing.land)**
 | **[Between Us](https://boing.land/between-us/)** | Questions, mysteries and games. Across the table, across the world, or against the computer. | iPhone and Android | [between&#8209;us](https://github.com/boing-land/between-us) |
 | **[Signed](https://boing.land/signed/)** | A certificate of authenticity for your artwork, ready to sign, in two minutes. | Any web browser · Computer, tablet or phone | [signed](https://github.com/boing-land/signed) |
 | **[Folio](https://boing.land/folio/)** | A lookbook maker. A beautiful PDF of your work, ready to send to a collector or a gallery. | Any web browser · Computer or tablet | [folio](https://github.com/boing-land/folio) |
-| **[Museum.Studio](https://boing.land/museum-studio/)** (coming soon) | The back office for the working artist. | Your own web hosting | Soon |
+| **[Placard](https://boing.land/placard/)** | Wall labels for artists, with a QR code that opens the work on your own website. | Any web browser · Computer or tablet | [placard](https://github.com/boing-land/placard) |
+| **[Museum.Studio](https://boing.land/museum-studio/)** | The back office for the working artist. Your website, collectors, sales and paperwork, in one place. | Your own web hosting | [museum&#8209;studio](https://github.com/boing-land/museum-studio) |
 | **[Tidy](https://boing.land/tidy/)** (coming soon) | Tidies the home screen of your iPhone in seconds, from your computer. | Windows computer · iPhone | Soon |
 | **[In Case](https://boing.land/in-case/)** | If something happens to you, everything your family needs is here. | Any phone, tablet or computer | [in&#8209;case](https://github.com/boing-land/in-case) |
 
